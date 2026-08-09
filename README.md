@@ -1,147 +1,97 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi+👋,+I'm+Prajwal+K;Software+Engineer+💻;React+Native+Developer+📱;Full+Stack+Developer+🚀;Python+Developer+🐍;Cybersecurity+Enthusiast+🛡️;Always+Learning+New+Things+🚀" />
-</h1>
+<h1 align="center">Hi 👋, I'm Prajwal K</h1>
+<h3 align="center">Aspiring Python Developer | Backend & Automation Enthusiast | MCA Student</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00F7FF,100:8A2BE2&text=Welcome%20To%20My%20GitHub&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/prajwalk-sec">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="https://linkedin.com/in/prajwalkamalaksha">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:prajwaladkar279@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=prajwalk-sec&label=Profile%20Views&color=00F7F7&style=for-the-badge"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Building+RESTful+APIs+with+Python+%26+Flask;Automating+Security+Workflows;Exploring+AI-Powered+Automation" alt="Typing SVG" />
 </p>
 
 ---
 
-# 🚀 About Me
+### 🚀 About Me
 
-<table>
-<tr>
+- 🎓 Currently pursuing my **Master of Computer Applications (MCA)** at Srinivas Institute of Technology
+- 💻 Hands-on experience building **backend systems, RESTful APIs, and full-stack apps** with Python, Flask, FastAPI, Node.js, and Express.js
+- 🔐 Experienced in **automating security workflows** — port scanning, vulnerability mapping, and automated PDF report generation
+- 🌱 Currently growing into **AI-powered automation and backend engineering**
+- 📫 Reach me at **prajwaladkar279@gmail.com**
+- 🌐 Connect with me on [LinkedIn](https://linkedin.com/in/prajwalkamalaksha)
 
-<td width="60%" valign="top">
+---
 
-## 👨‍💻 Who Am I?
+### 🛠️ Tech Stack
 
-### ⚡ Animated Developer Profile
+**Languages**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Backend & APIs**
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
+
+**Databases**
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Frontend**
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Tools & Workflow**
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/-Nmap-000000?style=flat-square&logo=nmap&logoColor=white)
+
+---
+
+### 🔥 Featured Projects
+
+#### 🛡️ [Threat Intelligence Dashboard](https://github.com/prajwalk-sec)
+Flask + React.js dashboard automating network security workflows — port scanning, risk assessment, vulnerability mapping, scan-history tracking, and automated PDF report generation. RESTful APIs (Python/Flask) consumed by a React frontend via Axios.
+
+#### 🕵️ [Cybersecurity Vulnerability Scanner](https://github.com/prajwalk-sec)
+Flask-based web application automating vulnerability scanning — port scanning, risk classification, scan-history tracking, and automated PDF report generation. Backend built with Python and SQLite, with an interactive Plotly dashboard for security insights.
+
+---
+
+### 📜 Certifications
+
+- 🐍 Python Full Stack Development Internship (10 Weeks)
+- 🔐 Cyber Security & Ethical Hacking Internship (16 Weeks)
+- 🤖 Machine Learning with Python — IBM Developer Skills Network
+- ☁️ Cloud Computing Architecture — Great Learning
+- 🛡️ Zero Trust Cloud Security — Zscaler
+- 📊 Python for Machine Learning — Great Learning
+
+---
+
+### 💼 Experience
+
+**Cyber Security & Ethical Hacking Intern** — SuprMentr Technologies Pvt. Ltd. *(Feb 2026 – May 2026)*
+- Performed network reconnaissance and vulnerability assessment using Kali Linux, Nmap, Wireshark, Nessus, and Burp Suite
+- Contributed to the Threat Intelligence Dashboard project for cyber threat monitoring and analysis
+- Applied OSINT, network scanning, and web application security concepts to identify security risks
+
+---
+
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2000&pause=600&color=00F7F7&center=true&vCenter=true&width=750&lines=Software+Engineer;Full+Stack+Developer;React+Native+Developer;Python+%7C+Flask+Developer;Cybersecurity+Enthusiast"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=prajwalk-sec&show_icons=true&theme=default&count_private=true" alt="Prajwal's GitHub stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prajwalk-sec" alt="Prajwal's GitHub streak" height="165"/>
 </p>
 
-```yaml
-Name      : Prajwal K
-Role      : Aspiring Software Engineer | Full Stack Developer | React Native 
-Location  : Mangalore, Karnataka 🇮🇳
-Education : MCA (2024–2026)
-College   : Srinivas Institute of Technology
-
-Passion:
-  - Full Stack Development
-  - React Native Development
-  - Python & Flask
-  - Cyber Security
-
-Current Focus:
-  - Building Production Ready Applications
-  - Mobile App Development
-  - Threat Intelligence Systems
-  - DSA & System Design
-```
-
----
-
-### 🚀 Engineering Mindset
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=18&duration=1800&pause=500&color=00F7F7&center=true&vCenter=true&width=650&lines=Think+Like+An+Engineer;Build+Scalable+Systems;Write+Clean+Code;Solve+Real+Problems;Ship+Production+Apps+🚀"/>
-</p>
-
-### 💡 A Little About Me
-
-- 🚀 Passionate about building modern **Web & Mobile Applications**
-- 📱 React Native Developer creating cross-platform apps
-- 💻 Full Stack Developer with React.js, Flask, Node.js & MongoDB
-- 🛡️ Cyber Security & Threat Intelligence enthusiast
-- 🌱 Learning DSA & System Design
-- 🎯 Goal: Become a top software engineer
-
-</td>
-
-<td width="40%" align="center">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230"/>
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=prajwalk-sec&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prajwalk-sec&theme=tokyonight&hide_border=true"/>
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalk-sec&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 💻 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,javascript,react,nodejs,express,flask,mongodb,mysql,sqlite,html,css,git,github,vscode,postman&perline=8"/>
-</p>
-
----
-
-## 🛡️ Cyber Security
-
-```text
-🔐 Ethical Hacking
-🌐 Threat Intelligence
-🔍 Vulnerability Assessment
-🛡️ Network Security
-☁️ Zero Trust Security
-🚨 Risk Analysis
-```
-
----
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="750"/>
-
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalk-sec&layout=compact&theme=default" alt="Top Languages" height="165"/>
 </p>
 
 ---
 
 <p align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:8A2BE2,100:00F7F7"/>
-
+  <i>💡 "Eager to grow into AI-powered automation and backend engineering roles."</i>
 </p>
