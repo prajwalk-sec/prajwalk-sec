@@ -1,450 +1,226 @@
+# 👋 Hi, I'm Prajwal K
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=PRAJWAL%20K&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%E2%80%A2%20Backend%20Developer%20%E2%80%A2%20Automation%20Enthusiast&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=PRAJWAL%20K&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Python%20Developer%20%7C%20Backend%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=850&lines=%F0%9F%90%8D+Python+%7C+Flask+%7C+FastAPI;%E2%9A%99%EF%B8%8F+Building+RESTful+Backend+APIs;%F0%9F%94%90+Automating+Cybersecurity+Workflows;%F0%9F%A4%96+Exploring+AI%2FML+Applications" alt="Typing SVG"/>
+### Full-Stack Python Developer | Backend Developer | Django Developer
 
-<br/>
+Building practical web applications, REST APIs and scalable backend solutions.
 
-<a href="https://linkedin.com/in/prajwalkamalaksha">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/prajwalk-sec">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="mailto:prajwaladkar279@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/prajwalkamalaksha)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/prajwalk-sec)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prajwaladkar279@gmail.com)
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=prajwalk-sec&style=for-the-badge&color=8A2BE2" alt="Profile Views"/>
+![Profile Views](https://komarev.com/ghpvc/?username=prajwalk-sec&style=flat-square&color=2563EB)
 
 </div>
 
 ---
 
-# 🐍 About Me
+## 👨‍💻 About Me
 
-I'm a **Python Developer and MCA graduate** with hands-on experience building backend systems, RESTful APIs, automation tools, and full-stack applications.
+I'm a **Full-Stack Python Developer and MCA graduate** with hands-on experience building web applications, backend systems and RESTful APIs.
 
-My technical experience includes **Python, Flask, FastAPI, Node.js, Express.js, MySQL, MongoDB, SQLite, React.js, and REST API development**.
+- 🐍 Strong foundation in Python programming.
+- ⚙️ Backend development using Django, Django REST Framework and Flask.
+- 🔌 Experience developing and integrating REST APIs.
+- 💻 Frontend development using React.js, JavaScript, HTML and CSS.
+- 🗄️ Database experience with PostgreSQL, MySQL and SQLite.
+- 🔐 Practical exposure to cybersecurity and Python automation.
+- 🚀 Interested in building real-world software applications.
 
-I also have practical cybersecurity training and project experience where I used Python automation for **port scanning, vulnerability mapping, risk assessment, scan-history tracking, and automated PDF reporting**.
+📍 Location: Sullia, Karnataka, India
 
-Currently, I'm focused on strengthening my skills in **Python backend development, API development, automation, databases, and AI/ML applications**.
-
----
-
-## 👨‍💻 Developer Profile
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-```yaml
-name: Prajwal K
-role: Python Developer
-education: MCA Graduate
-location: Bengaluru, Karnataka, India
-
-primary_focus:
-  - Python Backend Development
-  - REST API Development
-  - Database Integration
-  - Python Automation
-
-additional_focus:
-  - Cybersecurity Automation
-  - Machine Learning
-  - AI-powered Applications
-
-backend:
-  - Flask
-  - FastAPI
-  - Node.js
-  - Express.js
-
-databases:
-  - MySQL
-  - MongoDB
-  - SQLite
-```
-
-</td>
-
-<td width="50%" valign="top">
-
-<img src="https://media.giphy.com/media/qgQUggACo3Pfv687qPC/giphy.gif" width="100%"/>
-
-</td>
-</tr>
-</table>
+🎯 Career Goal: Full-Stack Python Developer / Backend Developer
 
 ---
 
-# 💻 Tech Stack
+## 🛠️ Technical Skills
 
-<div align="center">
+### Programming Languages
 
-### 🐍 Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=python,js&perline=4"/>
+### Backend Development
 
-<br/><br/>
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+### Frontend Development
 
-### ⚙️ Backend & APIs
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,express&perline=4"/>
+### Databases
 
-<br/><br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
+### Tools & Technologies
 
-### 🗄️ Databases
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge)
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&perline=4"/>
+### Cybersecurity Tools
 
-<br/><br/>
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-
-### ⚛️ Frontend
-
-<img src="https://skillicons.dev/icons?i=react,tailwind&perline=4"/>
-
-<br/><br/>
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-
-### 🔐 Security & Automation
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)
-![Nessus](https://img.shields.io/badge/Nessus-00A88F?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
 
-### 🛠️ Development Tools
+---
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)
+## 🚀 Featured Projects
 
-</div>
+### 🏠 HomeNest – Property Rental Management System
+
+**Technologies:** Python, Django, HTML, CSS, JavaScript, PostgreSQL, Docker
+
+A web-based property rental management application that connects property owners and tenants.
+
+**Key Features**
+- Property listing and management.
+- Property search and browsing.
+- Owner and tenant role-based access.
+- Rental application management.
+- Application approval and rejection.
+- Maintenance request management.
+- PostgreSQL database integration.
+- Docker-based deployment configuration.
+
+🔗 **Repository:** [HomeNest](https://github.com/prajwalk-sec/HomeNest)
+
+### 🛡️ Threat Intelligence Dashboard
+
+**Technologies:** Python, Flask, React.js, SQLite, REST APIs, Axios
+
+A full-stack cybersecurity application designed to automate network scanning and vulnerability analysis.
+
+**Key Features**
+- Automated port scanning.
+- Vulnerability identification.
+- Risk assessment and classification.
+- Scan history tracking.
+- Interactive dashboard and visualizations.
+- Automated PDF report generation.
+- Flask REST API integration with React.
+
+### 🔐 Cybersecurity Vulnerability Scanner
+
+**Technologies:** Python, Flask, SQLite, Plotly
+
+A Python-based application for network reconnaissance, vulnerability analysis and security reporting.
+
+**Key Features**
+- Network and port scanning.
+- Risk classification.
+- Vulnerability analysis.
+- Scan history management.
+- Interactive data visualization.
+- PDF report generation.
 
 ---
 
-# 🔥 Featured Projects
+## 💼 Internship Experience
 
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-## 🛡️ Threat Intelligence Dashboard
-
-**Python • Flask • React.js • REST APIs • Axios**
-
-A full-stack dashboard that automates network security workflows and supports security analysis.
-
-### Features
-
-* 🔎 Port scanning
-* ⚠️ Risk assessment
-* 🛡️ Vulnerability mapping
-* 📊 Risk visualization
-* 🗂️ Scan-history tracking
-* 📄 Automated PDF reports
-* 🔌 Flask REST APIs
-* ⚛️ React frontend
-
-### Technical Work
-
-* Built backend automation services using Python and Flask
-* Developed RESTful APIs consumed by React
-* Integrated frontend and backend using Axios
-* Automated scanning and reporting workflows
-
-</td>
-
-<td width="50%" valign="top">
-
-## 🔍 Cybersecurity Vulnerability Scanner
-
-**Python • Flask • SQLite • Plotly**
-
-A Flask-based application designed to automate vulnerability scanning and security reporting.
-
-### Features
-
-* 🔎 Port scanning
-* ⚠️ Risk classification
-* 📊 Vulnerability analysis
-* 🗂️ Scan-history tracking
-* 🗄️ SQLite storage
-* 📈 Plotly visualization
-* 📄 Automated PDF reports
-
-### Technical Work
-
-* Developed Python/Flask backend modules
-* Implemented SQLite data storage
-* Built risk-analysis functionality
-* Created interactive security dashboards
-* Automated vulnerability reporting
-
-</td>
-
-</tr>
-</table>
-
----
-
-# ⚙️ Python Development
-
-My Python development focus:
-
-```text
-                 🐍 PYTHON
-                     │
-        ┌────────────┼────────────┐
-        ↓            ↓            ↓
-     Backend       APIs       Automation
-        │            │            │
-        ↓            ↓            ↓
-     Flask        REST API     Security
-    FastAPI       Design       Workflows
-        │            │            │
-        └────────────┼────────────┘
-                     ↓
-               🗄️ Databases
-                     │
-                     ↓
-               🤖 AI / ML
-```
-
-### Areas I'm strengthening
-
-* Python fundamentals
-* Functions & modular programming
-* Object-Oriented Programming
-* Exception handling
-* File handling
-* REST API development
-* Database integration
-* SQL
-* Flask
-* FastAPI
-* Python automation
-* AI/ML integration
-
----
-
-# 🔐 Cybersecurity Experience
-
-I completed practical training in **Cyber Security & Ethical Hacking**, focusing on network security and vulnerability assessment.
-
-### Exposure
-
-* Network reconnaissance
-* Network scanning
-* Vulnerability assessment
-* OSINT
-* Kali Linux
-* Nmap
-* Wireshark
-* Nessus
-* Burp Suite
-* Basic web application security
-
-My cybersecurity background gives me an additional perspective when developing **Python automation and backend tools for security workflows**.
-
----
-
-# 🤖 AI / Machine Learning
-
-I have coursework exposure to **Machine Learning with Python** and Python-based machine learning.
-
-### Certifications / Coursework
-
-* **Machine Learning with Python** — IBM Developer Skills Network
-* **Python for Machine Learning** — Great Learning
-
-### Current Direction
-
-```text
-Python
-   +
-Backend Development
-   +
-Automation
-   +
-Machine Learning
-   ↓
-AI-powered Applications
-```
-
----
-
-# ☁️ Cloud & Security Learning
-
-* ☁️ **Cloud Computing Architecture** — Great Learning
-* 🔐 **Zero Trust Cloud Security** — Zscaler
-
----
-
-# 🎓 Education
-
-| Qualification                                  | Institution                                    |         Score |
-| ---------------------------------------------- | ---------------------------------------------- | ------------: |
-| 🎓 **MCA — Master of Computer Applications**   | Srinivas Institute of Technology               |  **CGPA 7.9** |
-| 🎓 **BCA — Bachelor of Computer Applications** | St. Philomena College                          | **CGPA 6.78** |
-| 📘 **PUC**                                     | St. Philomena College                          |       **75%** |
-| 📗 **SSLC**                                    | Vivekananda English Medium High School, Sullia |       **76%** |
-
----
-
-# 💼 Internships & Training
-
-### 🐍 Python Full Stack Development Internship
+### Python Full Stack Development Internship
 
 **Duration:** 10 Weeks
 
-Practical training in full-stack development.
+Practical training in full-stack application development and related technologies.
 
-### 🔐 Cyber Security & Ethical Hacking Internship
+### Cyber Security & Ethical Hacking Internship
 
-**SuperMentor Technologies Pvt. Ltd.**
+**Organization:** SuprMentr Technologies Pvt. Ltd.
 
-**Feb 2026 – May 2026**
+**Duration:** February 2026 – May 2026
 
-Practical training focused on:
-
-* Network security
-* Vulnerability assessment
-* Network reconnaissance
-* Security analysis
-* Kali Linux
-* Nmap
-* Wireshark
-* Nessus
-* Burp Suite
+**Areas of Exposure**
+- Network reconnaissance.
+- Vulnerability assessment.
+- Network security.
+- Security analysis.
+- Python automation.
+- Kali Linux, Nmap and Wireshark.
+- Nessus and Burp Suite.
 
 ---
 
-# 🏆 Certifications
+## 🎓 Education
+
+| Qualification | Institution | Score |
+|---|---|---|
+| MCA | Srinivas Institute of Technology | 7.9 CGPA |
+| BCA | St. Philomena College | 6.78 CGPA |
+| PUC | St. Philomena College | 75% |
+| SSLC | Vivekananda English Medium High School | 76% |
+
+---
+
+## 📜 Certifications
+
+- Machine Learning with Python – IBM Developer Skills Network
+- Python for Machine Learning – Great Learning
+- Cloud Computing Architecture – Great Learning
+- Zero Trust Cloud Security – Zscaler
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-![IBM](https://img.shields.io/badge/Machine_Learning_with_Python-IBM-052FAD?style=for-the-badge\&logo=ibm\&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=prajwalk-sec&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
 
-![Great Learning](https://img.shields.io/badge/Cloud_Computing_Architecture-Great_Learning-1E88E5?style=for-the-badge)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalk-sec&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
-![Zscaler](https://img.shields.io/badge/Zero_Trust_Cloud_Security-Zscaler-1E88E5?style=for-the-badge\&logo=zscaler\&logoColor=white)
-
-![Python ML](https://img.shields.io/badge/Python_for_Machine_Learning-Great_Learning-1E88E5?style=for-the-badge)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=prajwalk-sec&theme=tokyonight&hide_border=true" width="65%"/>
 
 </div>
 
 ---
 
-# 🧠 Strengths
+## 🎯 Career Interests
 
-<div align="center">
+- Full-Stack Python Development
+- Python Backend Development
+- Django & Django REST Framework
+- REST API Development
+- Database Design and Integration
+- React.js Development
+- Web Application Development
 
-![Problem Solving](https://img.shields.io/badge/Problem%20Solving-8A2BE2?style=for-the-badge)
-![Debugging](https://img.shields.io/badge/Debugging-8A2BE2?style=for-the-badge)
-![Analytical Thinking](https://img.shields.io/badge/Analytical%20Thinking-8A2BE2?style=for-the-badge)
-![Team Collaboration](https://img.shields.io/badge/Team%20Collaboration-8A2BE2?style=for-the-badge)
-
-![Communication](https://img.shields.io/badge/Communication-8A2BE2?style=for-the-badge)
-![Adaptability](https://img.shields.io/badge/Adaptability-8A2BE2?style=for-the-badge)
-![Quick Learner](https://img.shields.io/badge/Quick%20Learner-8A2BE2?style=for-the-badge)
-![Time Management](https://img.shields.io/badge/Time%20Management-8A2BE2?style=for-the-badge)
-
-</div>
+**Currently looking for entry-level opportunities where I can contribute, learn and grow as a software developer.**
 
 ---
 
-# 📊 GitHub Analytics
+## 📬 Let's Connect
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prajwalk-sec&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=8A2BE2" height="165"/>
+📧 **Email:** [prajwaladkar279@gmail.com](mailto:prajwaladkar279@gmail.com)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalk-sec&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=8A2BE2" height="165"/>
+💼 **LinkedIn:** [linkedin.com/in/prajwalkamalaksha](https://linkedin.com/in/prajwalkamalaksha)
+
+💻 **GitHub:** [github.com/prajwalk-sec](https://github.com/prajwalk-sec)
+
+🌐 **Portfolio:** [Visit My Portfolio](https://prajwal-portfolio-gecx.onrender.com/)
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prajwalk-sec&theme=radical&hide_border=true&background=0D1117&ring=8A2BE2&fire=8A2BE2" width="60%"/>
+### 🚀 Build | Learn | Innovate | Grow
 
-</div>
-
----
-
-# 🎯 Career Focus
-
-<div align="center">
-
-### 🐍 Python Developer
-
-### ⚙️ Backend Developer
-
-### 🔌 API Developer
-
-### 🤖 Automation Developer
-
-### 💻 Software Developer
-
-<br/>
-
-I'm interested in building real-world applications involving:
-
-**Python • Backend Systems • REST APIs • Databases • Automation • AI/ML**
-
-</div>
-
----
-
-# 📬 Let's Connect
-
-<div align="center">
-
-<a href="mailto:prajwaladkar279@gmail.com">
-<img src="https://img.shields.io/badge/Email-prajwaladkar279%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/prajwalkamalaksha">
-<img src="https://img.shields.io/badge/LinkedIn-Prajwal%20K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/prajwalk-sec">
-<img src="https://img.shields.io/badge/GitHub-prajwalk--sec-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## 🚀 Build • Learn • Automate • Improve
-
-### *Turning Python into practical solutions.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer" width="100%"/>
+*Turning ideas into practical software solutions.*
 
 </div>
