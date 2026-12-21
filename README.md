@@ -20,6 +20,9 @@
 <a href="mailto:prajwaladkar279@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-9d4edd?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1033" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=prajwal-sec&label=Profile+Views&color=9d4edd&style=flat-square&labelColor=1a1033" alt="Profile views"/>
 
+
+🌐 **Portfolio:** [prajwal-portfolio-gecx.onrender.com](https://prajwal-portfolio-gecx.onrender.com/)
+
 </div>
 
 <br/>
