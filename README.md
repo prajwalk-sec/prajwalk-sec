@@ -26,22 +26,31 @@
 
 ---
 
+---
+ 
 ## ✦ About Me
-
-```python
-class Prajwal:
-    role      = "Python Backend Developer"
-    education = "MCA Graduate"
-    focus     = ["REST APIs", "Database Design", "Problem Solving"]
-    learning  = ["Django", "SQL", "Backend Engineering"]
-    mindset   = "Think logically. Build efficiently. Keep learning."
-```
-
-I'm an **MCA graduate** passionate about **backend development and problem-solving**.
-I enjoy writing Python logic, developing **REST APIs**, designing **database operations** and building **reliable backend applications**.
-
-Currently strengthening my skills in **Python, Django, SQL and backend engineering**.
-
+ 
+Hi, I'm **Prajwal K**, an **MCA graduate** and **Python backend developer**.
+ 
+I enjoy turning ideas into reliable, working software: writing clean Python logic, building **REST APIs** and designing **efficient database operations**. I like understanding how every part of a system fits together, and improving one project at a time.
+ 
+Right now I'm sharpening my skills in **Python, Django, SQL and backend engineering**.
+ 
+<table>
+<tr>
+<td>🎯 <b>Focus</b></td>
+<td><code>REST APIs</code> · <code>Database Design</code> · <code>Problem Solving</code></td>
+</tr>
+<tr>
+<td>🌱 <b>Learning</b></td>
+<td><code>Django</code> · <code>SQL</code> · <code>Backend Engineering</code></td>
+</tr>
+<tr>
+<td>💡 <b>Mindset</b></td>
+<td><code>Think</code> • <code>Build</code> • <code>Learn</code></td>
+</tr>
+</table>
+ 
 ---
 
 ## 🛠️ Tech Stack
